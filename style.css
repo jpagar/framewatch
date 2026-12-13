@@ -28,3 +28,4 @@ dt { font-weight: 600; margin-top: 14px; }
 dd { margin: 2px 0 0; }
 li { margin: 4px 0; }
 footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 14px; }
+.disclosure { color: var(--muted); font-size: 15px; }
